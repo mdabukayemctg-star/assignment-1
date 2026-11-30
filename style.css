@@ -573,3 +573,24 @@ footer h2 {
   width: 16px;
   height: 16px;
 }
+@media (max-width: 768px) {
+  .hero-section {
+    flex-direction: column;
+    padding: 32px 20px;
+    min-height: auto;
+  }
+  .title-a { font-size: 32px; }
+  .hero-image { width: 100%; height: auto; }
+  .btn-first { width: 100%; }
+
+  .pillars-container,
+  .vision-grid { grid-template-columns: 1fr; }
+
+  .news-card,
+  .news-card.reverse { flex-direction: column; }
+  .news-image { width: 100%; height: auto; }
+
+  .subscribe-form { flex-direction: column; gap: 10px; }
+  .subscribe-form input,
+  .subscribe-form button { border-radius: 6px; }
+}
