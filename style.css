@@ -1,7 +1,7 @@
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
   font-family: "Fira Sans", sans-serif;
 }
 body {
@@ -18,13 +18,13 @@ main {
   padding: 0 20px;
 }
 main > section {
-  margin-bottom: 40px;
+  margin-bottom: 80px;
 }
 .navigation-container {
   max-width: 1280px;
-  height: 100px;
   margin: 0 auto;
   padding: 0 20px;
+  height: 100px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -88,10 +88,6 @@ main > section {
   height: 100%;
   object-fit: contain;
 }
-.pillars-section {
-    max-width: 1280px;
-    margin: 80px auto;
-}
 .pillars-section h2 {
     font-size: 32px;
     font-weight: 700;
@@ -105,14 +101,11 @@ main > section {
 .pillar-card {
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
     background-color: #ffffff;
     padding: 24px;
-    width: 302px;
-    height: 244px;
     border: 1px solid #dddddd;
     border-radius: 16px;
-    gap: 24px;
+    gap: 8px;
 }
 .pillar-card img {
     width: 64px;
@@ -172,8 +165,8 @@ main > section {
 .card-green {background-color :#c6e4d6; }
 .card-yellow {background-color :#f7ebcf;}
 
-.first-A
-.first-B
+.first-A,
+.first-B,
 .first-C {
   margin-top: auto;
   padding: 11px 20px;
@@ -275,18 +268,14 @@ select {
     font-size: 13px;
     font-weight: 600;
 }
-
 .news-section {
-    width: 100%;
-    padding: 30px;
+   width: 100%;
 }
-
 .news-title-one {
     font-size: 32px;
     color: #111;
     margin-bottom: 15px;
 }
-
 .news-description {
     font-size: 15px;
     color: #555;
@@ -298,13 +287,10 @@ select {
     display: flex;
     align-items: center;
     gap: 22px;
-
     width: 100%;
     background-color: white;
-
     padding: 30px;
     margin-bottom: 25px;
-
     border: 1px solid #ddd;
     border-radius: 15px;
 }
@@ -320,28 +306,22 @@ select {
 .news-image img {
     width: 100%;
     height: 100%;
-
     object-fit: cover;
     border-radius: 16px;
 }
-
 .news-letter {
     flex: 1;
 }
-
 .news-letter h3 {
     font-size: 22px;
     color: #414141;
     margin-bottom: 10px;
 }
-
 .news-logo {
     width: 125px;
     height: 25px;
-
     object-fit: contain;
     object-position: left;
-
     display: block;
     margin-bottom: 8px;
 }
@@ -362,12 +342,9 @@ select {
 .news-btn {
     background-color: #006a50;
     color: white;
-
     padding: 10px 20px;
-
     border: none;
     border-radius: 6px;
-
     font-size: 13px;
     font-weight: bold;
 
@@ -505,7 +482,6 @@ select {
   outline: none;
   margin-bottom: 20px;
 }
-
 .more-donate-btn {
   padding: 10px 24px;
   font-family: inherit;
